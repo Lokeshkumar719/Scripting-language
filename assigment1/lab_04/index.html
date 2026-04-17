@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Feedback Form</title>
+
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e9f1f7;
+    }
+
+    .container {
+      width: 500px;
+      margin: 40px auto;
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      border-top: 6px solid #1e3a8a;
+    }
+
+    h2 {
+        text-align: center;
+        color: #1e3a8a;
+    }
+
+    label {
+        font-weight: bold;
+        color: #374151;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #cbd5e1;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 4px rgba(37,99,235,0.5);
+    }
+
+    .rating-group {
+      margin-bottom: 15px;
+    }
+
+    .rating-group input {
+      width: auto;
+      margin-right: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #1e40af;
+    }
+</style>
+
+</head>
+
+<body>
+  <div class="container">
+    <h2>Student Feedback Form</h2>
+
+    <form name="feedbackForm" onsubmit="return validateForm()">
+        
+      <label for="studentName">Student Name:</label>
+      <input type="text" id="studentName" name="studentName" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="faculty">Faculty Name:</label>
+      <select id="faculty" name="faculty" required>
+        <option value="">--Select Faculty--</option>
+        <option>Dr. Sweeti shah</option>
+        <option>Dr. Murmu</option>
+        <option>Dr. Shweta sharma</option>
+        <option>Prof. Mayank Dave</option>
+        <option>Prof. S.K jain</option>
+        <option>Dr. Bharti sinha</option>
+      </select>
+      
+      <label>Rating:</label>
+      <div class="rating-group">
+        <input type="radio" name="rating" value="1"> 1
+        <input type="radio" name="rating" value="2"> 2
+        <input type="radio" name="rating" value="3"> 3
+        <input type="radio" name="rating" value="4"> 4
+        <input type="radio" name="rating" value="5"> 5
+      </div>
+
+      <label for="positive">Positive Aspects:</label>
+      <textarea id="positive" name="positive" rows="4" required></textarea>
+
+      <label for="improvement">Areas for Improvement:</label>
+      <textarea id="improvement" name="improvement" rows="4" required></textarea>
+
+      <button type="submit">Submit Feedback</button>
+    </form>
+  </div>
+</body>
+</html>

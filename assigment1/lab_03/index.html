@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Profile Card</title>
+
+    <style>
+        body {
+            background-color: #f0f2f5;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .profile-card {
+            width: 300px;
+            height: 420px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        
+        .profile-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #0077b5;
+            margin-bottom: 15px;
+        }
+
+        .profile-card h2 {
+            margin: 10px 0 5px;
+            color: #333;
+        }
+
+        .profile-card p {
+            margin: 5px 0;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .profile-card a {
+            display: block;
+            margin: 10px 0;
+            text-decoration: none;
+            color: #0077b5;
+            font-weight: bold;
+        }
+
+        .profile-card a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile-card">
+
+        <img src="profile_pic_linkdin.png" alt="Profile Picture">
+
+        <h2>Lokesh Kumar</h2>
+
+
+        <p>Computer Science Student</p>
+        <p>NIT Kurukshetra</p>
+
+        <a href="mailto:lokesh@6181005.com">📧 lokesh@example.com</a>
+        <a href="tel:+919034102256">📞 +91 9034102256</a>
+        <a href="https://www.linkedin.com/in/lokesh-kumar-2a1165395/" target="_blank">
+            LinkedIn Profile
+        </a>
+
+    </div>
+
+</body>
+</html>
